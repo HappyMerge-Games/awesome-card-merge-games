@@ -36,6 +36,9 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 
 * **[Why Casual Merge Mechanics Are Redefining Modern 18+ Card RPGs](https://medium.com/@IndieGameJourney/why-casual-merge-mechanics-are-redefining-modern-18-card-rpgs-8e5a3c284cd0)** — In-depth look at how tactile item synthesis, 75 progression stages, and lightweight Web/Android delivery shape modern card RPGs.
 
+* **[Happy Merge – 18+ Anime Card RPG & Merge Game on Itch.io](https://happymerge.itch.io/happy-merge-18-anime-card-rpg-merge-game)** — Official indie game portal featuring HTML5 browser quick-start, Android package guide, and screenshots.
+
+
 
 ## 🤝 Contributing
 
