@@ -27,6 +27,14 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 
 ---
 
+## 📚 Strategy & Gameplay Guides (Community Articles)
+
+* **[Happy Merge Overview: Online Merge Card RPG for 18+ Players](https://telegra.ph/Happy-Merge--Discover-Adult-Games-and-Online-Merge-Card-RPGs-for-18-Players-12-25)** — Introduction to the 75 stages, anime character collection, and browser/Android gameplay.
+* **[Item & Generator Guide: 8 Item Types and Cooldown Timers](https://telegra.ph/Happy-Merge-Item--Generator-Guide-Mastering-8-Item-Types-and-Cooldown-Timers-12-25)** — Tips on managing board space, energy, and spawner cooldown loops.
+* **[Stage & Collection Guide: Clearing 15 Chapters and 75 Levels](https://telegra.ph/Happy-Merge-Stage--Collection-Guide-Clearing-All-15-Chapters-and-75-Levels-12-25)** — Walkthrough strategies for chapter objectives and milestone rewards.
+* **[Card Collection Guide: Character Rarities and Upgrade Tiers](https://telegra.ph/Happy-Merge-Card-Collection-Guide-Character-Rarities-Unlock-Rules-and-Upgrade-Tiers-12-25)** — How to unlock heroine cards, combine duplicates, and boost deck stats.
+
+
 ## 🤝 Contributing
 
 Know a great card collection or merge-progression game that deserves a spot on this list? Feel free to open an Issue or submit a suggestion!
