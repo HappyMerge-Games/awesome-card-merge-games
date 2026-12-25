@@ -41,6 +41,8 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 
 * **[Happy Merge – 18+ Anime Card RPG & Merge Game on Itch.io](https://happymerge.itch.io/happy-merge-18-anime-card-rpg-merge-game)** — Official indie game portal featuring HTML5 browser quick-start, Android package guide, and screenshots.
 
+* **[Happy Merge Official Release Thread (F95zone)](https://f95zone.to/threads/happy-merge-v1-0-happymerge.324766/#post-22739925)** — Official release notes, community feedback, and direct Web/Android access links.
+
 
 ## 🤝 Contributing
 
