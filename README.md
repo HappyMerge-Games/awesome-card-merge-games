@@ -34,6 +34,8 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 * **[Stage & Collection Guide: Clearing 15 Chapters and 75 Levels](https://telegra.ph/Happy-Merge-Stage--Collection-Guide-Clearing-All-15-Chapters-and-75-Levels-12-25)** — Walkthrough strategies for chapter objectives and milestone rewards.
 * **[Card Collection Guide: Character Rarities and Upgrade Tiers](https://telegra.ph/Happy-Merge-Card-Collection-Guide-Character-Rarities-Unlock-Rules-and-Upgrade-Tiers-12-25)** — How to unlock heroine cards, combine duplicates, and boost deck stats.
 
+* **[Why Casual Merge Mechanics Are Redefining Modern 18+ Card RPGs](https://medium.com/@IndieGameJourney/why-casual-merge-mechanics-are-redefining-modern-18-card-rpgs-8e5a3c284cd0)** — In-depth look at how tactile item synthesis, 75 progression stages, and lightweight Web/Android delivery shape modern card RPGs.
+
 
 ## 🤝 Contributing
 
