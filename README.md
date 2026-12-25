@@ -43,6 +43,7 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 
 * **[Happy Merge Official Release Thread (F95zone)](https://f95zone.to/threads/happy-merge-v1-0-happymerge.324766/#post-22739925)** — Official release notes, community feedback, and direct Web/Android access links.
 
+* **[Optimizing HTML5 Canvas & Asset Lazy-Loading for Web and Mobile RPGs (Hashnode)](https://happymerge.hashnode.dev/optimizing-html5-canvas-asset-lazy-loading-for-lightweight-web-and-mobile-puzzle-rpgs)** — Technical devlog on sprite atlases, WebP compression, and cross-platform performance in Happy Merge.
 
 
 ## 🤝 Contributing
