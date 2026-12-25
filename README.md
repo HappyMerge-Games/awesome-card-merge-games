@@ -38,6 +38,9 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 
 * **[Happy Merge – 18+ Anime Card RPG & Merge Game on Itch.io](https://happymerge.itch.io/happy-merge-18-anime-card-rpg-merge-game)** — Official indie game portal featuring HTML5 browser quick-start, Android package guide, and screenshots.
 
+## 🎬 Gameplay Videos & Official Portals
+* **[Happy Merge Gameplay Trailer on YouTube](https://www.youtube.com/shorts/jOoaQxfTRkI)** — Quick gameplay preview showcasing anime card collection and item synthesis mechanics.
+
 
 
 ## 🤝 Contributing
