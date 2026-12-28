@@ -45,8 +45,8 @@ A curated list of notable card collection, synthesis/merge mechanics, and charac
 
 * **[Optimizing HTML5 Canvas & Asset Lazy-Loading for Web and Mobile RPGs (Hashnode)](https://happymerge.hashnode.dev/optimizing-html5-canvas-asset-lazy-loading-for-lightweight-web-and-mobile-puzzle-rpgs)** — Technical devlog on sprite atlases, WebP compression, and cross-platform performance in Happy Merge.
 
-* **[10 Best Merge Games to Play Right Now (2026 Year-End Edition)](https://happymerge.fun/articles/10-best-merge-games-2026.html)
-> Cozy, story-driven, and no-energy merge games worth playing across iOS, Android, PC, and Web.
+* **[10 Best Merge Games to Play Right Now (2026 Year-End Edition) (Happy Merge)](https://happymerge.fun/articles/10-best-merge-games-2026.html)** — Curated year-end roundup covering top cozy, story-driven, and no-energy merge games across Web, PC, iOS, and Android.
+
 
 
 ## 🤝 Contributing
